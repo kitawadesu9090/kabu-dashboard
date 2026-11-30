@@ -1,52 +1,16 @@
 {
-  "updated": "2026/11/27 12:52",
-  "date": "2026-11-27",
+  "updated": "2026/11/30 12:02",
+  "date": "2026-11-30",
   "count": {
-    "up": 2,
+    "up": 4,
     "down": 1,
-    "div": 2,
-    "earn": 10
+    "div": 0,
+    "earn": 5
   },
   "items": [
     {
-      "title": "【決算速報】シリウスＶ、未定だった今期配当は2期ぶり3円で復配8:00株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/12624426577032c851e727c952b4145854c251f6",
-      "type": "div",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】シリウスビジョン、26年12月年間1株配当3円。8:00アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/b19970ac44e3d074ccc6be4c19c301ea4502b326",
-      "type": "div",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】タカショー<7590>---27年1月期3Qは増益、経常利益は69.8％増11/26フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/5d87abb60b1832bce691e4b1bfd4b7d8e0afb5f5",
-      "type": "earn",
-      "code": "7590",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】DyDo<2590>---27年1月期3Qは増益、経常利益は164.6％増11/26フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/613442a726f194ccd2e888f2ce0822f7310e1538",
-      "type": "earn",
-      "code": "2590",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "★本日の【サプライズ決算】速報 (11月26日)11/26株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/00c206013326f362faaa8ea354edc9bd343ed19e",
+      "title": "【決算速報】ＧＭＯ、非開示だった今期売上は12％増収で16期連続最高更新へ11/27株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/74de9e1f65a390f6e018945f4c974580642d9921",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -54,8 +18,17 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ファンペップ、非開示だった今期最終は赤字縮小へ11/26株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/25e918a85042fee39d612f41be3b72cb7a13491c",
+      "title": "【決算速報】ヤガミ<7488>---27年4月期2Qは増益、経常利益は4.1％増11/27フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/6b694bd3f8fb8b045ce310dd750d4f35f1d92f42",
+      "type": "earn",
+      "code": "7488",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "★本日の【サプライズ決算】速報 (11月27日)11/27株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/641419259c81da1f946d851abb7cfd12a1327d69",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -63,26 +36,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】タカショー、2-10月期(3Q累計)経常が70％増益で着地・8-10月期は赤字縮小11/26株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/379ca57e19aecf05a83db73c62fdcdc3687b0636",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＤｙＤｏ、2-10月期(3Q累計)経常は2.6倍増益で着地11/26株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/afc2e6f58c82a4bf7668f8bdc3f7afc17341b5f3",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】パワーソリュ、今期経常を一転微増益に上方修正・最高益更新へ11/26株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/1f7a15ea0352de7a3046360a926e76323cf24e0e",
+      "title": "【決算速報】オータケ、今期最終を50％上方修正・最高益予想を上乗せ11/27株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/a6e12bef03f03b15edbb833414c296aa2992c63b",
       "type": "up",
       "code": "",
       "pub": "",
@@ -90,44 +45,8 @@
       "source": "yahoo"
     },
     {
-      "title": "＜決算速報＞タカショー、２７年１月期第３四半期決算は純損益２６００万円の黒字11/26ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/312254a6df4edb52fed056bf0323d3d6076c5d55",
-      "type": "earn",
-      "code": "２６００",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞ＤｙＤｏ、２７年１月期第３四半期決算は純利益５６．７億円11/26ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/c824346976e9bb0d6507a1db772b17e53bf39c9b",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ダイドーＧＨ、3Q累計経常8,221百万。11/26アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/9cefe3163ae922ffe9a5514ad091a5435925890a",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】タカショー、3Q累計経常401百万。11/26アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/b3d070d465776787e2375de79eeb1c22216829f8",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】東陽倉、今期最終を一転20％増益に上方修正11/26株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/d34734b1c613f7ddf362c4ed5d00c39715fe4e95",
+      "title": "【決算速報】アゼアス、上期経常を53％上方修正11/27株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/60cd44e03184eb747f0ecbd0d43b5782c0454deb",
       "type": "up",
       "code": "",
       "pub": "",
@@ -135,9 +54,45 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】松竹、今期最終を25％下方修正11/26株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/b480b90b458905c15ad304352390b61b6436afb6",
+      "title": "【決算速報】京成、今期最終を一転34％増益に上方修正、配当も8円増額11/27株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/54d1f04d6cb6ec183ed0f17ff00d07cf805babb2",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ハイレックス、前期経常を一転31％減益に下方修正11/27株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/35ffee2faf817f666446eaaeea866b5f564dd3cd",
       "type": "down",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ヤガミ、今期経常を一転1％増益に上方修正・最高益、配当も14円増額11/27株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/9d796b0bef0ee30a4ec101a1b484dce73207869a",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞ヤガミ、２７年４月期第２四半期決算は純利益２．０％増11/27ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/43627c339f47b01c4491e62f744b6e5498a996d3",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ヤガミ、中間経常1,168百万。事前予想を上回る11/27アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/d5f1cc9d3e1fb809254f2f6b566e8deb7dc3d3f0",
+      "type": "earn",
       "code": "",
       "pub": "",
       "desc": "",
