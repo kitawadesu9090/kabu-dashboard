@@ -1,16 +1,25 @@
 {
-  "updated": "2026/11/30 12:02",
-  "date": "2026-11-30",
+  "updated": "2026/12/01 19:18",
+  "date": "2026-12-01",
   "count": {
-    "up": 4,
+    "up": 8,
     "down": 1,
-    "div": 0,
-    "earn": 5
+    "div": 1,
+    "earn": 7
   },
   "items": [
     {
-      "title": "【決算速報】ＧＭＯ、非開示だった今期売上は12％増収で16期連続最高更新へ11/27株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/74de9e1f65a390f6e018945f4c974580642d9921",
+      "title": "【決算速報】伊藤園<2593>---27年4月期2Qは増益、経常利益は12.3％増18:18フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/cb6dd9c125a12d6963bf5addd5e274f41bdd5b7d",
+      "type": "earn",
+      "code": "2593",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "★本日の【サプライズ決算】速報 (12月01日)17:06株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/56508a4a143906aef2aad689da3ee7911078e741",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -18,26 +27,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ヤガミ<7488>---27年4月期2Qは増益、経常利益は4.1％増11/27フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/6b694bd3f8fb8b045ce310dd750d4f35f1d92f42",
-      "type": "earn",
-      "code": "7488",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "★本日の【サプライズ決算】速報 (11月27日)11/27株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/641419259c81da1f946d851abb7cfd12a1327d69",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】オータケ、今期最終を50％上方修正・最高益予想を上乗せ11/27株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/a6e12bef03f03b15edbb833414c296aa2992c63b",
+      "title": "【決算速報】オンデック、前期経常を2.6倍上方修正・2期ぶり最高益更新へ17:00株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/ada6be81b76ff59dd504e5b28cb27e43274b4836",
       "type": "up",
       "code": "",
       "pub": "",
@@ -45,8 +36,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】アゼアス、上期経常を53％上方修正11/27株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/60cd44e03184eb747f0ecbd0d43b5782c0454deb",
+      "title": "【決算速報】ｍｅｉｔｏ、今期最終を74％上方修正・2期ぶり最高益更新へ16:00株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/587f43df95f5cd149d5076238c96c7bcfbe8982f",
       "type": "up",
       "code": "",
       "pub": "",
@@ -54,8 +45,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】京成、今期最終を一転34％増益に上方修正、配当も8円増額11/27株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/54d1f04d6cb6ec183ed0f17ff00d07cf805babb2",
+      "title": "【決算速報】トライアル、今期最終を3.1倍上方修正・2期ぶり最高益、配当も3円増額15:45株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/edf5b8fd130be31ff744f4a982c7a8735737ed8b",
       "type": "up",
       "code": "",
       "pub": "",
@@ -63,8 +54,17 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ハイレックス、前期経常を一転31％減益に下方修正11/27株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/35ffee2faf817f666446eaaeea866b5f564dd3cd",
+      "title": "【決算速報】ファーストＡ、今期経常を4％上方修正・最高益予想を上乗せ15:31株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/2c2e3c2d941a77bd5d04173c9e68e62d82d9d0f7",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】グッドコムＡ、前期経常を60％下方修正15:31株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/edb897a0632923f077ddd09af0f4a6dceeb2e87d",
       "type": "down",
       "code": "",
       "pub": "",
@@ -72,8 +72,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ヤガミ、今期経常を一転1％増益に上方修正・最高益、配当も14円増額11/27株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/9d796b0bef0ee30a4ec101a1b484dce73207869a",
+      "title": "【決算速報】伊藤園、今期経常を2％上方修正、配当も4円増額15:31株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/a98535d3690a48c73fbf08f874dc6d7dd9d6d86a",
       "type": "up",
       "code": "",
       "pub": "",
@@ -81,8 +81,17 @@
       "source": "yahoo"
     },
     {
-      "title": "＜決算速報＞ヤガミ、２７年４月期第２四半期決算は純利益２．０％増11/27ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/43627c339f47b01c4491e62f744b6e5498a996d3",
+      "title": "【決算速報】十六ＦＧ、今期経常を9％上方修正・最高益予想を上乗せ、配当も2円増額15:31株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/02565052fc2ee7af1d025dce8ba61ac670219d1e",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞伊藤園、２７年４月期第２四半期決算は純利益６．３％増15:30ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/c3648a7299ffa3b2bd558cf26ac97ff6a65336b7",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -90,13 +99,67 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ヤガミ、中間経常1,168百万。事前予想を上回る11/27アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/d5f1cc9d3e1fb809254f2f6b566e8deb7dc3d3f0",
+      "title": "【決算速報】伊藤園、中間経常16,785百万。15:30アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/7bb16dccb9e1cc0ffb7f3b107c0af5702226880e",
       "type": "earn",
       "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】グラン、今期経常を2.7倍上方修正11:30株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/fced9287975cfb2e3e598e0319972cdad1169d85",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】旭精機、今期最終を2.2倍上方修正11:06株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/95fddc85e3edffaad7520776dc805d33805496d4",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ピープル<7865>---27年1月期3Qは赤字縮小、経常損益は▲1億400万円11/30フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/84a4e511b3b490dc9d709a9f389a58c7aede4d97",
+      "type": "earn",
+      "code": "7865",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "ゲーム株8社がそろって増益…資産1億円の投資家が注目する、大型新作だけに頼らないゲーム会社の稼ぎ方(みんかぶマガジン)",
+      "link": "https://news.yahoo.co.jp/articles/ba0e8ecfd167527c2028ad7cb43401684908a740?source=rss",
+      "type": "earn",
+      "code": "",
+      "pub": "Tue, 01 Dec 2026 10:11:07 GMT",
+      "desc": "本稿で紹介している個別銘柄：ソニーグループ（6758）、コナミグループ（9766）、カプコン（9697）、スクウェア・エニックス・ホールディングス（9684）、任天堂（7974）、バンダイナムコホール",
+      "source": "yahoo_news"
+    },
+    {
+      "title": "JTのロシア事業、利益の約4分の1が「一時管理」に…年272円の配当予想に揺れる株主が見るべきもの(みんかぶマガジン)",
+      "link": "https://news.yahoo.co.jp/articles/cf0ba7349b48364ec824e2709d1123e2717845e3?source=rss",
+      "type": "div",
+      "code": "",
+      "pub": "Tue, 01 Dec 2026 10:10:33 GMT",
+      "desc": "11月9日、日本たばこ産業（JT）はロシアのすべての現地法人が「一時管理」の対象になったと発表した。利益の約25％を稼ぐ事業の経営権を実質的に奪われ、年272円の配当予想や先行きに不安を抱く株主は少な",
+      "source": "yahoo_news"
+    },
+    {
+      "title": "百貨店の免税売上高が急減　消費税免税の「リファンド方式」導入影響か(WWDJAPAN.com)",
+      "link": "https://news.yahoo.co.jp/articles/cc8276a21f1dd9e0c3b445327a030befff583d7f?source=rss",
+      "type": "earn",
+      "code": "",
+      "pub": "Tue, 01 Dec 2026 09:45:00 GMT",
+      "desc": "百貨店大手4社（三越伊勢丹、高島屋、大丸松坂屋百貨店、阪急阪神百貨店）は1日、2026年11月度の売上高速報を発表した。訪日客向けの消費税免税制度が「リファンド方式」に切り替わった最初の月となったが、",
+      "source": "yahoo_news"
     }
   ],
   "schedule": []
