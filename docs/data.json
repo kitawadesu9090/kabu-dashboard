@@ -1,15 +1,51 @@
 {
-  "updated": "2026/12/01 19:18",
-  "date": "2026-12-01",
+  "updated": "2026/12/03 02:08",
+  "date": "2026-12-03",
   "count": {
-    "up": 8,
+    "up": 7,
     "down": 1,
     "div": 1,
-    "earn": 7
+    "earn": 3
   },
   "items": [
     {
-      "title": "【決算速報】伊藤園<2593>---27年4月期2Qは増益、経常利益は12.3％増18:18フィスコ",
+      "title": "★本日の【サプライズ決算】速報 (12月02日)12/2株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/891066ea90aafe4aa59b4b50917740b0a066db70",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】日本空調、今期最終を28％上方修正・最高益予想を上乗せ、配当も15円増額12/2株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/38855983f6376e05e7373ea3fe09ce47bbbf6c60",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ａｂｃ、今期最終を61％上方修正・最高益予想を上乗せ12/2株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/dbe048bcb77f4a27902f54cb4fb0ea46b5bdeccb",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】昴、27年02月年間1株配当60円。12/2アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/b8f86cf891e9fa040104f29c18764d7c239ed47a",
+      "type": "div",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】伊藤園<2593>---27年4月期2Qは増益、経常利益は12.3％増12/1フィスコ",
       "link": "https://finance.yahoo.co.jp/news/detail/cb6dd9c125a12d6963bf5addd5e274f41bdd5b7d",
       "type": "earn",
       "code": "2593",
@@ -18,7 +54,7 @@
       "source": "yahoo"
     },
     {
-      "title": "★本日の【サプライズ決算】速報 (12月01日)17:06株探ニュース",
+      "title": "★本日の【サプライズ決算】速報 (12月01日)12/1株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/56508a4a143906aef2aad689da3ee7911078e741",
       "type": "earn",
       "code": "",
@@ -27,7 +63,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】オンデック、前期経常を2.6倍上方修正・2期ぶり最高益更新へ17:00株探ニュース",
+      "title": "【決算速報】オンデック、前期経常を2.6倍上方修正・2期ぶり最高益更新へ12/1株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/ada6be81b76ff59dd504e5b28cb27e43274b4836",
       "type": "up",
       "code": "",
@@ -36,7 +72,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ｍｅｉｔｏ、今期最終を74％上方修正・2期ぶり最高益更新へ16:00株探ニュース",
+      "title": "【決算速報】ｍｅｉｔｏ、今期最終を74％上方修正・2期ぶり最高益更新へ12/1株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/587f43df95f5cd149d5076238c96c7bcfbe8982f",
       "type": "up",
       "code": "",
@@ -45,7 +81,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】トライアル、今期最終を3.1倍上方修正・2期ぶり最高益、配当も3円増額15:45株探ニュース",
+      "title": "【決算速報】トライアル、今期最終を3.1倍上方修正・2期ぶり最高益、配当も3円増額12/1株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/edf5b8fd130be31ff744f4a982c7a8735737ed8b",
       "type": "up",
       "code": "",
@@ -54,7 +90,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ファーストＡ、今期経常を4％上方修正・最高益予想を上乗せ15:31株探ニュース",
+      "title": "【決算速報】ファーストＡ、今期経常を4％上方修正・最高益予想を上乗せ12/1株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/2c2e3c2d941a77bd5d04173c9e68e62d82d9d0f7",
       "type": "up",
       "code": "",
@@ -63,7 +99,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】グッドコムＡ、前期経常を60％下方修正15:31株探ニュース",
+      "title": "【決算速報】グッドコムＡ、前期経常を60％下方修正12/1株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/edb897a0632923f077ddd09af0f4a6dceeb2e87d",
       "type": "down",
       "code": "",
@@ -72,93 +108,12 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】伊藤園、今期経常を2％上方修正、配当も4円増額15:31株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/a98535d3690a48c73fbf08f874dc6d7dd9d6d86a",
+      "title": "12月の年末調整から基礎控除が引き上げ後の額に。収入が給与だけなら、年665万5556円以下の人は基礎控除が104万円になる(LIMO)",
+      "link": "https://news.yahoo.co.jp/articles/b5d9771bacd6a32ec52b32b07d551e7cb32cf988?source=rss",
       "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】十六ＦＧ、今期経常を9％上方修正・最高益予想を上乗せ、配当も2円増額15:31株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/02565052fc2ee7af1d025dce8ba61ac670219d1e",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞伊藤園、２７年４月期第２四半期決算は純利益６．３％増15:30ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/c3648a7299ffa3b2bd558cf26ac97ff6a65336b7",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】伊藤園、中間経常16,785百万。15:30アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/7bb16dccb9e1cc0ffb7f3b107c0af5702226880e",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】グラン、今期経常を2.7倍上方修正11:30株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/fced9287975cfb2e3e598e0319972cdad1169d85",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】旭精機、今期最終を2.2倍上方修正11:06株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/95fddc85e3edffaad7520776dc805d33805496d4",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ピープル<7865>---27年1月期3Qは赤字縮小、経常損益は▲1億400万円11/30フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/84a4e511b3b490dc9d709a9f389a58c7aede4d97",
-      "type": "earn",
-      "code": "7865",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "ゲーム株8社がそろって増益…資産1億円の投資家が注目する、大型新作だけに頼らないゲーム会社の稼ぎ方(みんかぶマガジン)",
-      "link": "https://news.yahoo.co.jp/articles/ba0e8ecfd167527c2028ad7cb43401684908a740?source=rss",
-      "type": "earn",
-      "code": "",
-      "pub": "Tue, 01 Dec 2026 10:11:07 GMT",
-      "desc": "本稿で紹介している個別銘柄：ソニーグループ（6758）、コナミグループ（9766）、カプコン（9697）、スクウェア・エニックス・ホールディングス（9684）、任天堂（7974）、バンダイナムコホール",
-      "source": "yahoo_news"
-    },
-    {
-      "title": "JTのロシア事業、利益の約4分の1が「一時管理」に…年272円の配当予想に揺れる株主が見るべきもの(みんかぶマガジン)",
-      "link": "https://news.yahoo.co.jp/articles/cf0ba7349b48364ec824e2709d1123e2717845e3?source=rss",
-      "type": "div",
-      "code": "",
-      "pub": "Tue, 01 Dec 2026 10:10:33 GMT",
-      "desc": "11月9日、日本たばこ産業（JT）はロシアのすべての現地法人が「一時管理」の対象になったと発表した。利益の約25％を稼ぐ事業の経営権を実質的に奪われ、年272円の配当予想や先行きに不安を抱く株主は少な",
-      "source": "yahoo_news"
-    },
-    {
-      "title": "百貨店の免税売上高が急減　消費税免税の「リファンド方式」導入影響か(WWDJAPAN.com)",
-      "link": "https://news.yahoo.co.jp/articles/cc8276a21f1dd9e0c3b445327a030befff583d7f?source=rss",
-      "type": "earn",
-      "code": "",
-      "pub": "Tue, 01 Dec 2026 09:45:00 GMT",
-      "desc": "百貨店大手4社（三越伊勢丹、高島屋、大丸松坂屋百貨店、阪急阪神百貨店）は1日、2026年11月度の売上高速報を発表した。訪日客向けの消費税免税制度が「リファンド方式」に切り替わった最初の月となったが、",
+      "code": "5556",
+      "pub": "Wed, 02 Dec 2026 11:48:00 GMT",
+      "desc": "11月も下旬に入り、勤め先から年末調整の書類の提出を求められる時期になりました。配偶者がいる人は、毎年同じ用紙だからと前年と同じ書き方で済ませがちです。◆【画像】配偶者控除・配偶者特別控除の額を見ると",
       "source": "yahoo_news"
     }
   ],
