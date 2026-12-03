@@ -1,16 +1,43 @@
 {
-  "updated": "2026/12/03 02:08",
-  "date": "2026-12-03",
+  "updated": "2026/12/04 06:15",
+  "date": "2026-12-04",
   "count": {
-    "up": 7,
-    "down": 1,
+    "up": 2,
+    "down": 0,
     "div": 1,
-    "earn": 3
+    "earn": 14
   },
   "items": [
     {
-      "title": "★本日の【サプライズ決算】速報 (12月02日)12/2株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/891066ea90aafe4aa59b4b50917740b0a066db70",
+      "title": "【決算速報】不二電機<6654>---27年1月期3Qは増益、経常利益は27.2％増12/3フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/36a0edd5dbe26d72412ee75aae3757c53dd2dbea",
+      "type": "earn",
+      "code": "6654",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】内田洋行<8057>---27年7月期1Qは増益、経常利益は9.2％増12/3フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/35b64995679196afb31a9595c0936f68d9853c40",
+      "type": "earn",
+      "code": "8057",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ダイサン<4750>---27年4月期2Qは減益、経常利益は99.2％減12/3フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/9798bb5737f8ad988d400e6f728bacbb94c1d2db",
+      "type": "earn",
+      "code": "4750",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "★本日の【サプライズ決算】速報 (12月03日)12/3株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/d3f36920af11cd9883571c9f8d1d92767b33bad5",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -18,8 +45,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】日本空調、今期最終を28％上方修正・最高益予想を上乗せ、配当も15円増額12/2株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/38855983f6376e05e7373ea3fe09ce47bbbf6c60",
+      "title": "【決算速報】ＴＢＳＨＤ、今期経常を3％上方修正・最高益予想を上乗せ、配当も20円増額12/3株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/539f0fcbfb1bf8d89bdaee2ba48ae11b08326694",
       "type": "up",
       "code": "",
       "pub": "",
@@ -27,8 +54,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ａｂｃ、今期最終を61％上方修正・最高益予想を上乗せ12/2株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/dbe048bcb77f4a27902f54cb4fb0ea46b5bdeccb",
+      "title": "【決算速報】ａｂｃ、今期最終を25％上方修正・最高益予想を上乗せ12/3株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/a3463b0ac67924046b707894fea89e1806822e77",
       "type": "up",
       "code": "",
       "pub": "",
@@ -36,84 +63,102 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】昴、27年02月年間1株配当60円。12/2アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/b8f86cf891e9fa040104f29c18764d7c239ed47a",
+      "title": "【決算速報】内田洋、8-10月期(1Q)経常は9％増益で着地12/3株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/449f513593d74fced9dcb51e5ec75f5f02eab4e5",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】不二電機、2-10月期(3Q累計)経常が27％増益で着地・8-10月期も3倍増益12/3株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/50d68d2c711da1c7db899bc47a7a0f32da8e858c",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ダイサン、上期最終が赤字転落で着地・8-10月期は45％減益12/3株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/4389c40d7845c5ab9c2e33ed6523e161664d5ad2",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞ダイサン、２７年４月期第２四半期決算は純損益６２００万円の赤字12/3ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/a3b55a80113658b99cdb9681c8b58fb23cf8b5e3",
+      "type": "earn",
+      "code": "６２００",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞内田洋、２７年７月期第１四半期決算は純利益７．７％増12/3ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/701b995fa46aa78daebb06da269570e20fe8ea2b",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞不二電機、２７年１月期第３四半期決算は純利益３０．５％増の大幅増益12/3ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/4b4e9ef1310c6ee7fd0b59cacfb4223e45382e66",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】内田洋行、1Q経常3,599百万。12/3アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/0b9a9cd00a24e8d858ad1f8047b054bcfaac9280",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ダイサン、中間経常1百万。12/3アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/925bc39376dff1e7b63684f220772373b727453e",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】不二電機工業、3Q累計経常262百万。12/3アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/0260abed931a489bdc7941e93d7f146fdf3bfa9f",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "中部スーパー４社　10月売上高　２社が既存店増収　改装や販促策が奏功(中部経済新聞)",
+      "link": "https://news.yahoo.co.jp/articles/b5a1b54eb6f19e4661a4fe8ab07c8a0b65312f06?source=rss",
+      "type": "earn",
+      "code": "",
+      "pub": "Thu, 03 Dec 2026 20:15:24 GMT",
+      "desc": "中部地方の主要スーパー４社の10月売上高（速報値）がまとまった。既存店売上高は、改装や販促強化が奏功し、２社が前年同月実績を上回った。客数は５カ月ぶりに全社プラスとなった。食料品の値上げが続き、節約志",
+      "source": "yahoo_news"
+    },
+    {
+      "title": "【介護保険の負担と金融所得】確定申告しない配当やNISAの利益は「判定に入らない」65歳以上の保険料は全国平均月6225円(LIMO)",
+      "link": "https://news.yahoo.co.jp/articles/963921a4f26ed7b6ca3d98f62996f93c9d7e92a1?source=rss",
       "type": "div",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】伊藤園<2593>---27年4月期2Qは増益、経常利益は12.3％増12/1フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/cb6dd9c125a12d6963bf5addd5e274f41bdd5b7d",
-      "type": "earn",
-      "code": "2593",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "★本日の【サプライズ決算】速報 (12月01日)12/1株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/56508a4a143906aef2aad689da3ee7911078e741",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】オンデック、前期経常を2.6倍上方修正・2期ぶり最高益更新へ12/1株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/ada6be81b76ff59dd504e5b28cb27e43274b4836",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ｍｅｉｔｏ、今期最終を74％上方修正・2期ぶり最高益更新へ12/1株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/587f43df95f5cd149d5076238c96c7bcfbe8982f",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】トライアル、今期最終を3.1倍上方修正・2期ぶり最高益、配当も3円増額12/1株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/edf5b8fd130be31ff744f4a982c7a8735737ed8b",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ファーストＡ、今期経常を4％上方修正・最高益予想を上乗せ12/1株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/2c2e3c2d941a77bd5d04173c9e68e62d82d9d0f7",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】グッドコムＡ、前期経常を60％下方修正12/1株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/edb897a0632923f077ddd09af0f4a6dceeb2e87d",
-      "type": "down",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "12月の年末調整から基礎控除が引き上げ後の額に。収入が給与だけなら、年665万5556円以下の人は基礎控除が104万円になる(LIMO)",
-      "link": "https://news.yahoo.co.jp/articles/b5d9771bacd6a32ec52b32b07d551e7cb32cf988?source=rss",
-      "type": "up",
-      "code": "5556",
-      "pub": "Wed, 02 Dec 2026 11:48:00 GMT",
-      "desc": "11月も下旬に入り、勤め先から年末調整の書類の提出を求められる時期になりました。配偶者がいる人は、毎年同じ用紙だからと前年と同じ書き方で済ませがちです。◆【画像】配偶者控除・配偶者特別控除の額を見ると",
+      "code": "6225",
+      "pub": "Thu, 03 Dec 2026 20:05:00 GMT",
+      "desc": "厚生労働省は2026年11月26日、社会保障審議会の介護保険部会で、65歳以上の人が納める介護保険料（第1号保険料）の在り方や、利用者負担の判断基準についての資料を示しました。資料では、介護保険の保険",
       "source": "yahoo_news"
     }
   ],
