@@ -1,15 +1,114 @@
 {
-  "updated": "2026/12/08 16:21",
-  "date": "2026-12-08",
+  "updated": "2026/12/09 15:17",
+  "date": "2026-12-09",
   "count": {
-    "up": 1,
-    "down": 3,
-    "div": 0,
-    "earn": 13
+    "up": 2,
+    "down": 2,
+    "div": 1,
+    "earn": 9
   },
   "items": [
     {
-      "title": "【決算速報】泉州電業<9824>---26年10月期は増益、経常利益は52.2％増16:17フィスコ",
+      "title": "【決算速報】ミライアル、27年01月年間1株配当60円。12:00アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/1e141f535b642f886722b79f1bf39ca8ddd4344c",
+      "type": "div",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】光ビジネス、今期経常を一転36％減益に下方修正10:00株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/70e5c594f45fdffad46a7f438525fdfd62e3b3d1",
+      "type": "down",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ミライアル<4238>---27年1月期3Qは増益、経常利益は141.2％増12/8フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/e4f89f8a1d85d1a556b7e1977b126cdd202690ab",
+      "type": "earn",
+      "code": "4238",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】サムコ<6387>---27年7月期1Qは増益、経常利益は591.7％増12/8フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/319b634039188c1c79b8cb3153e3c1438be93f53",
+      "type": "earn",
+      "code": "6387",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ジャストプラ<4287>---27年1月期3Q12/8フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/2f3c51ed62a984603bc5af0beaf43ec95e8fd283",
+      "type": "earn",
+      "code": "4287",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】Ｂガレジ<3180>---27年4月期2Qは増益、経常利益は67.3％増12/8フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/6bed0e1a94e79aa43c131c4eacdd5d3201c73a9a",
+      "type": "earn",
+      "code": "3180",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ストリーム<3071>---27年1月期3Qは増益、経常利益は141％増12/8フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/193403ea82738abad513ab1300ec0ca9df085ac3",
+      "type": "earn",
+      "code": "3071",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】グリーンエナ<1436>---27年4月期2Qは増益、経常利益は192.8％増12/8フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/f8733f43682d6bde48e21e832b4939178636d119",
+      "type": "earn",
+      "code": "1436",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】アスカネット<2438>---27年4月期2Qは赤字転落、経常損益は▲1億600万円12/8フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/0dd230e6002c464637a773e8c3cf3d7a71d0ddd5",
+      "type": "earn",
+      "code": "2438",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】クミアイ化、前期経常を4％上方修正12/8株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/43fd80d7a5e6596d386e05fbf26fa3fa2c18dac6",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "★本日の【サプライズ決算】速報 (12月08日)12/8株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/9d3b72d203b4ff04d7f7ac78112cf59d0cc699cb",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】泉州電業<9824>---26年10月期は増益、経常利益は52.2％増12/8フィスコ",
       "link": "https://finance.yahoo.co.jp/news/detail/81780bd19cd3eacc144c46f999f65a55bd214288",
       "type": "earn",
       "code": "9824",
@@ -18,7 +117,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】モルフォ、前期最終を赤字拡大に下方修正16:01株探ニュース",
+      "title": "【決算速報】モルフォ、前期最終を赤字拡大に下方修正12/8株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/cf7779a3ab6b1e97fa3504512560a5b439296645",
       "type": "down",
       "code": "",
@@ -27,135 +126,9 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】Ｂガレージ、上期経常が67％増益で着地・8-10月期も50％増益15:31株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/4fadfdbb84c5f9b4a7cf4fb739e0bd9529ec551d",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】土屋ＨＤ、前期経常を一転赤字に下方修正15:31株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/c512e3ff2cb58397476b00734e39f762c24371ad",
-      "type": "down",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】グリーンエナ、今期経常を3％上方修正・最高益予想を上乗せ15:31株探ニュース",
+      "title": "【決算速報】グリーンエナ、今期経常を3％上方修正・最高益予想を上乗せ12/8株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/d8d3d2fee306b47020c1a0cd57d02a7d5e2fdfb4",
       "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】サムコ、8-10月期(1Q)経常は6.9倍増益で着地15:31株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/7227121463ce02ea3e80b79f081d7c6ec941adc9",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ジャストプラ、2-10月期(3Q累計)経常が9％減益で着地・8-10月期も20％減益15:31株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/acd794ff649444553e71fbc8c8c908ae5f97f741",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】アスカネット、上期経常が赤字転落で着地・8-10月期も赤字転落15:31株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/e1383565a5a5f8ea098c1d180996995553712c73",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ミロク、前期経常を一転赤字に下方修正15:31株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/a37500001e228de5ae6c487dcdbf0ba4d4b5362f",
-      "type": "down",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞Ｂガレージ、２７年４月期第２四半期決算は純利益６０．６％増の大幅増益15:30ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/b64f2f55bb8445aa5bda520a70d500f3445d47c3",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞アスカネット、２７年４月期第２四半期決算は純損益８２００万円の赤字15:30ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/f5931a8b557a576e304fb99de4335835f62307dc",
-      "type": "earn",
-      "code": "８２００",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞ジャストプラ、２７年１月期第３四半期決算は純利益４６．９％増の大幅増益15:30ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/61f9fb09a5ac4c5ad795f5d1232cc05d2ed9e4a3",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞サムコ、２７年７月期第１四半期決算は純利益７．０倍15:30ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/ddefff381f66b8bbbb733e8870749acbd1e5f624",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞グリーンエナ、２７年４月期第２四半期決算は純利益２．９倍15:30ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/4b8b5bd7fd947d6c6b55df13d8f0d23419a3ed4d",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】サムコ、1Q経常1,230百万。アナリスト予想を上回る15:30アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/8231c1ec612178eace5d238d31c787d3ffea7ea0",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ジャストプラン、3Q累計経常439百万。15:30アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/0d7b8980d60c99bc7a3302ea90124d458e1f5782",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ビューティガレジ、中間経常910百万。事前予想を上回る15:30アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/537f7fd36e02a5ef9eaee2af3bc6506b0fe080ea",
-      "type": "earn",
       "code": "",
       "pub": "",
       "desc": "",
