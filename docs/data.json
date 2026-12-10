@@ -1,138 +1,201 @@
 {
-  "updated": "2026/12/09 15:17",
-  "date": "2026-12-09",
+  "updated": "2026/12/10 19:04",
+  "date": "2026-12-10",
   "count": {
-    "up": 2,
-    "down": 2,
+    "up": 0,
+    "down": 0,
     "div": 1,
-    "earn": 9
+    "earn": 20
   },
   "items": [
     {
-      "title": "【決算速報】ミライアル、27年01月年間1株配当60円。12:00アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/1e141f535b642f886722b79f1bf39ca8ddd4344c",
+      "title": "【決算速報】シーイーシー<9692>---27年1月期3Qは増益、経常利益は19.2％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/c60e9046cebca85acd004189e06f3d49664b1b3f",
+      "type": "earn",
+      "code": "9692",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】きんえい<9636>---27年1月期3Qは減益、経常利益は17.4％減18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/bf2f9f1c5ada98f52cde2dd68eab3c955e816af4",
+      "type": "earn",
+      "code": "9636",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】アインＨＤ<9627>---27年4月期2Qは増益、経常利益は3.1％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/ffe25c15f9c8f6bf33841d4c632f84af2710bed5",
+      "type": "earn",
+      "code": "9627",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】スバル興<9632>---27年1月期3Q18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/53bfb94617b6ef749cee8d3de2ec38f3cc419a78",
+      "type": "earn",
+      "code": "9632",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】明豊エンター<8927>---27年7月期1Qは赤字転落、経常損益は▲1億9400万円18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/390fe0d2fcd22e60e97924de459e5726922c6a17",
+      "type": "earn",
+      "code": "8927",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】三井ハイテク<6966>---27年1月期3Qは増益、経常利益は83.4％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/c9efd48e4c6792ba79f6a44a0ec69d0d27e40b49",
+      "type": "earn",
+      "code": "6966",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】浜木綿<7682>---27年7月期1Qは増益、経常利益は111.9％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/cea628688755258196da52c34b1937542a03348d",
+      "type": "earn",
+      "code": "7682",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】Casa<7196>---27年1月期3Qは黒字転換、経常利益は2億3400万円18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/ed795e238ee5ab2f1f110e333cfd869c7be94b8a",
+      "type": "earn",
+      "code": "7196",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】鎌倉新書<6184>---27年1月期3Qは増益、経常利益は25.5％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/2e1904eaacfb6ae45dc9e896fc7d7a10cb321ba7",
+      "type": "earn",
+      "code": "6184",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ＷＳＣＯＰＥ<6619>---27年1月期3Qは赤字縮小、経常損益は▲63億1400万円18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/e71e07a77947f8c1f1d806d699536701619f06b3",
+      "type": "earn",
+      "code": "6619",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】エコム<6225>---27年7月期1Q18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/af884341a51ee0f0a0b12495907b22aea46d683c",
+      "type": "earn",
+      "code": "6225",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ユークス<4334>---27年1月期3Q18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/7b4927f94b9bd5c19190c8dd583ba1b449ef75e6",
+      "type": "earn",
+      "code": "4334",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】モイ<5031>---27年1月期3Qは増益、経常利益は0.6％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/c609fb4646678cd8761b0ae6080e4a31f1de89cd",
+      "type": "earn",
+      "code": "5031",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】コーセーＲＥ<3246>---27年1月期3Qは赤字拡大、経常損益は▲9600万円18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/db5561eb884d776d594343606574610a75a878cc",
+      "type": "earn",
+      "code": "3246",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】デジタルグリッド<350A>---27年7月期1Qは減益、経常利益は8.8％減18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/b33dc533baafffbb06dcd5ecf9c0abb9c6a4273e",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】GA TECH<3491>---26年10月期は増益、経常利益は41.5％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/38bf2d6570673e2c4b0dbb4d57c3eda70db908d3",
+      "type": "earn",
+      "code": "3491",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】アールプランナー<2983>---27年1月期3Qは増益、経常利益は34.2％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/4c8958adddf3a06967d885c6767b4b9b2ebc3034",
+      "type": "earn",
+      "code": "2983",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】新都HD<2776>---27年1月期3Qは増益、経常利益は52.8％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/52cef94be9877145e489826c1bf3563fcbdc47b0",
+      "type": "earn",
+      "code": "2776",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】くら寿司<2695>---26年10月期は減益、経常利益は19.5％減18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/1ac02e25356df64960d97849ce0a50e60cca04a3",
+      "type": "earn",
+      "code": "2695",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ギグワークス<2375>---26年10月期は増益、経常利益は3506.8％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/90545ffc2ac01c3e4dc07d415da335b94bb1e1a0",
+      "type": "earn",
+      "code": "2375",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【確定申告の配当所得】約2兆1428億円で「5年連続」の増加！所得1億円超の24.2％は株式の売却益が主な所得(LIMO)",
+      "link": "https://news.yahoo.co.jp/articles/3a091aaa86e5cd71ce1c0a40eb8e1c8860810d39?source=rss",
       "type": "div",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】光ビジネス、今期経常を一転36％減益に下方修正10:00株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/70e5c594f45fdffad46a7f438525fdfd62e3b3d1",
-      "type": "down",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ミライアル<4238>---27年1月期3Qは増益、経常利益は141.2％増12/8フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/e4f89f8a1d85d1a556b7e1977b126cdd202690ab",
-      "type": "earn",
-      "code": "4238",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】サムコ<6387>---27年7月期1Qは増益、経常利益は591.7％増12/8フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/319b634039188c1c79b8cb3153e3c1438be93f53",
-      "type": "earn",
-      "code": "6387",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ジャストプラ<4287>---27年1月期3Q12/8フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/2f3c51ed62a984603bc5af0beaf43ec95e8fd283",
-      "type": "earn",
-      "code": "4287",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】Ｂガレジ<3180>---27年4月期2Qは増益、経常利益は67.3％増12/8フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/6bed0e1a94e79aa43c131c4eacdd5d3201c73a9a",
-      "type": "earn",
-      "code": "3180",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ストリーム<3071>---27年1月期3Qは増益、経常利益は141％増12/8フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/193403ea82738abad513ab1300ec0ca9df085ac3",
-      "type": "earn",
-      "code": "3071",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】グリーンエナ<1436>---27年4月期2Qは増益、経常利益は192.8％増12/8フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/f8733f43682d6bde48e21e832b4939178636d119",
-      "type": "earn",
-      "code": "1436",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】アスカネット<2438>---27年4月期2Qは赤字転落、経常損益は▲1億600万円12/8フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/0dd230e6002c464637a773e8c3cf3d7a71d0ddd5",
-      "type": "earn",
-      "code": "2438",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】クミアイ化、前期経常を4％上方修正12/8株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/43fd80d7a5e6596d386e05fbf26fa3fa2c18dac6",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "★本日の【サプライズ決算】速報 (12月08日)12/8株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/9d3b72d203b4ff04d7f7ac78112cf59d0cc699cb",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】泉州電業<9824>---26年10月期は増益、経常利益は52.2％増12/8フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/81780bd19cd3eacc144c46f999f65a55bd214288",
-      "type": "earn",
-      "code": "9824",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】モルフォ、前期最終を赤字拡大に下方修正12/8株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/cf7779a3ab6b1e97fa3504512560a5b439296645",
-      "type": "down",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】グリーンエナ、今期経常を3％上方修正・最高益予想を上乗せ12/8株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/d8d3d2fee306b47020c1a0cd57d02a7d5e2fdfb4",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
+      "code": "1428",
+      "pub": "Thu, 10 Dec 2026 09:05:00 GMT",
+      "desc": "株の売却益や配当金は、所得が多い人ほど大きな割合を占めるといわれます。では、2025年中に株式などから得た所得を確定申告した人は、どれくらいいたのでしょうか。◆【画像】株式等の譲渡所得等と配当所得等の",
+      "source": "yahoo_news"
     }
   ],
   "schedule": []
