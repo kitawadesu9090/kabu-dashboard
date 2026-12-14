@@ -1,210 +1,192 @@
 {
-  "updated": "2026/12/11 20:16",
-  "date": "2026-12-11",
+  "updated": "2026/12/14 18:46",
+  "date": "2026-12-14",
   "count": {
     "up": 0,
     "down": 0,
-    "div": 0,
-    "earn": 22
+    "div": 1,
+    "earn": 19
   },
   "items": [
     {
-      "title": "【決算速報】丹青社<9743>---27年1月期3Qは減益、経常利益は36.9％減18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/416371e86aebf1f1ea26b013c96b96b3e1c9088d",
-      "type": "earn",
-      "code": "9743",
+      "title": "【決算速報】インソース、27年09月年間1株配当36円。18:37アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/379b71415ba4c9e4d52085432e0e2546a3aa5cca",
+      "type": "div",
+      "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】Ｈ．Ｉ．Ｓ．<9603>---26年10月期は減益、経常利益は22.8％減18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/3db70a24324ee10b28f4ea2e5b34af596364cee5",
+      "title": "【決算速報】ＧＥＮＤＡ<9166>---27年1月期3Qは減益、経常利益は15.9％減18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/eb733e3145cb8129a93f7c9c35a3c8d0706c2d38",
       "type": "earn",
-      "code": "9603",
+      "code": "9166",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】メディア総研<9242>---27年7月期1Qは赤字拡大、経常損益は▲1億1200万円18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/d7f3f223d3e65f48cac77d4c309c0aa2295a7c10",
+      "title": "【決算速報】デリバリコンサル<9240>---27年7月期1Qは減益、経常利益は75％減18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/b9869e6f7a4c6ff753ef51716a7d579c700d9e72",
       "type": "earn",
-      "code": "9242",
+      "code": "9240",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】トーホー<8142>---27年1月期3Qは増益、経常利益は1.9％増18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/924a25cece5c9ba3ae4e33ef21985ff81db1029d",
+      "title": "【決算速報】売れるG<9235>---27年7月期1Qは黒字転換、経常利益は1000万円18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/9690c7101e16c6d46e6f9f60eb8f75cad1c8858a",
       "type": "earn",
-      "code": "8142",
+      "code": "9235",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ジャパンＭ＆Ａ<9236>---26年10月期は黒字転換、経常利益は1億7000万円18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/03f8119812bdb2c0a022b12aefa6cec5a865f7fb",
+      "title": "【決算速報】ファースト住建<8917>---26年10月期は増益、経常利益は12.4％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/89547472794d056133cdeeeee82b3ff9867e3e2d",
       "type": "earn",
-      "code": "9236",
+      "code": "8917",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】光・彩<7878>---27年1月期3Qは増益、経常利益は259.2％増18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/455091b6cedf3f6bf0aba868116f632c4e50f3b4",
+      "title": "【決算速報】オーエムツー<7614>---27年1月期3Qは増益、経常利益は2.2％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/06250f0bbdc5bb88bba78efc98dbb628231d9120",
       "type": "earn",
-      "code": "7878",
+      "code": "7614",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ナイガイ<8013>---27年1月期3Qは赤字縮小、経常損益は▲2億2600万円18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/5dc668860ab70f470233f64a171a441a3f8fad10",
+      "title": "【決算速報】正栄食<8079>---26年10月期は増益、経常利益は8.3％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/ccbc876723f49f00bec05f55a3b8338081f8ceeb",
       "type": "earn",
-      "code": "8013",
+      "code": "8079",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】オービス<7827>---26年10月期は減益、経常利益は32.2％減18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/6b5c82d4de8d1d8724193b6ee9c3613a63cb2cbf",
+      "title": "【決算速報】ナ・デックス<7435>---27年4月期2Qは増益、経常利益は44.9％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/50a4b3200dc0db588e15b76d881c842d4b303f76",
       "type": "earn",
-      "code": "7827",
+      "code": "7435",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】Eインフィニティ<7692>---27年7月期1Qは赤字転落、経常損益は▲3億7200万円18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/970cc85334f90a6766ec18b16d72567b0cd98ade",
+      "title": "【決算速報】のむら産業<7131>---26年10月期は増益、経常利益は36.6％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/f5bcecdf9ad60d407972976658052b98f3c15110",
       "type": "earn",
-      "code": "7692",
+      "code": "7131",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】NATTY<7674>---27年1月期3Qは赤字縮小、経常損益は▲800万円18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/16435257c84d6076b9f4a507f1a5196040cf90e8",
+      "title": "【決算速報】ダイワサイクル<5888>---27年1月期3Qは減益、経常利益は5.6％減18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/7c2936885ac90dddabedefd3e77eb0894feda706",
       "type": "earn",
-      "code": "7674",
+      "code": "5888",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】さくらさく<7097>---27年7月期1Qは減益、経常利益は30.6％減18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/2305f6cc63fa25692546a99ccc8c77f7a9f1777a",
+      "title": "【決算速報】アップコン<5075>---27年1月期3Qは減益、経常利益は28.9％減18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/fbd35b4bfad0ffe0ab28a6933788d582f593e402",
       "type": "earn",
-      "code": "7097",
+      "code": "5075",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】グローバルS<7126>---27年7月期1Qは赤字縮小、経常損益は▲1億8900万円18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/17cf615059de14219e8ab8df75d2030e60907cd3",
+      "title": "【決算速報】Ｐアンチエイジ<4934>---27年7月期1Qは赤字転落、経常損益は▲500万円18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/e83be07dc302568647294a5721c888ffe61457de",
       "type": "earn",
-      "code": "7126",
+      "code": "4934",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】アシロ<7378>---26年10月期は減益、経常利益は10.8％減18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/c32fd6cb0456bbb095ee55cde5edbdd197e5a38b",
-      "type": "earn",
-      "code": "7378",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＩＮＳＰＥＣ<6656>---27年4月期2Qは赤字縮小、経常損益は▲1億4100万円18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/ea6c18625e8a30fced98259aaa1f1361dc69a0ed",
-      "type": "earn",
-      "code": "6656",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＯＳＧコーポ<6757>---27年1月期3Qは減益、経常利益は40.9％減18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/e56d70676bf923f842663ed9d7f125edd9eebbee",
-      "type": "earn",
-      "code": "6757",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】アルチザ<6778>---27年7月期1Qは赤字縮小、経常損益は▲900万円18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/61eeb0b4417591a59638aef1848b49d7256476f0",
-      "type": "earn",
-      "code": "6778",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ゼネパッカー<6267>---27年7月期1Qは増益、経常利益は233.8％増18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/e7f81fc8cb7be0b8ac287ab4f56c7a8eeea1b1a3",
-      "type": "earn",
-      "code": "6267",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】巴工業<6309>---26年10月期は増益、経常利益は13.1％増18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/f2d704e2c3163c9368f895f4ca72f86724a3a943",
-      "type": "earn",
-      "code": "6309",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＪＥＨ<5889>---27年1月期3Qは増益、経常利益は18.3％増18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/d5064a3d3d8697612e9992253cb092d10bb6f0a5",
-      "type": "earn",
-      "code": "5889",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ウエスコＨＤ<6091>---27年7月期1Qは増益、経常利益は198.7％増18:47フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/cadad918d072859ec6c7f798fb5c9221e9935565",
-      "type": "earn",
-      "code": "6091",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "タイミーが決算でストップ高！ トライアルHDは月次で大幅安…/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」12月11日号(ダイヤモンド・ザイ)",
-      "link": "https://news.yahoo.co.jp/articles/3fc305f974eb8c4b23485a772d19edbe5e98fafb?source=rss",
+      "title": "【決算速報】ＴＯブックス<500A>---27年4月期2Q18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/121dc8b408d91b77d7644cc69afe0be0ae9555cb",
       "type": "earn",
       "code": "",
-      "pub": "Fri, 11 Dec 2026 11:10:26 GMT",
-      "desc": "◆今日の内容を10秒でチェック！ ・日経平均は大幅反落、逃げ場なしの全面安で5万8000円割れ・タイミーが決算でストップ高！ トライアルHDは月次で大幅安…今日の株式相場＆話題株 早わかり！ 大幅反落",
-      "source": "yahoo_news"
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
     },
     {
-      "title": "HUMAN MADE、2〜10月期売上高は41.9％増　絶好調でも通期予想「据え置き」のワケ(WWDJAPAN.com)",
-      "link": "https://news.yahoo.co.jp/articles/4cbb3a0a595537a69fa575dbc251067e2e36e441?source=rss",
+      "title": "【決算速報】バリューゴルフ<3931>---27年1月期3Qは赤字転落、経常損益は▲6200万円18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/db760c865d0d7f61199341a2e551381611182b9d",
+      "type": "earn",
+      "code": "3931",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ＢＲＡＮＵ<460A>---26年10月期18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/c3aa8a693587bf0f306782fd1a29dbf84aa8bbae",
       "type": "earn",
       "code": "",
-      "pub": "Fri, 11 Dec 2026 10:15:00 GMT",
-      "desc": "HUMAN MADEの2026年2〜10月期連結業績は、売上高が前年同期比41.9％増の141億円、営業利益が同30.0％増の41億円、経常利益が同34.0％増の41億円、純利益が同41.6％増の29",
-      "source": "yahoo_news"
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】リンクユーＧ<4446>---27年7月期1Qは黒字転換、経常利益は9700万円18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/a60ba4d67f532d8f99581dcaf7529accbb928b56",
+      "type": "earn",
+      "code": "4446",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】グッドコムＡ<3475>---26年10月期は増益、経常利益は2.5％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/5b2425079dea4efea26f2d6d8f6db3d0fc07c86d",
+      "type": "earn",
+      "code": "3475",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】システム　ディ<3804>---26年10月期は増益、経常利益は10.8％増18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/a5628a458ba14b2e57e716ac2ec5738402b4b843",
+      "type": "earn",
+      "code": "3804",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ＪＭHD<3539>---27年7月期1Qは減益、経常利益は16.3％減18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/2675dff717ae461923060b24a91a7a1dffd815e2",
+      "type": "earn",
+      "code": "3539",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】アールエイシ<3248>---26年10月期は減益、経常利益は12.2％減18:17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/55e15caa6176668aa5cec2f00c6fb2ac9ec31d76",
+      "type": "earn",
+      "code": "3248",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
     }
   ],
   "schedule": []
