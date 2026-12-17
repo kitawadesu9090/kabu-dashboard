@@ -1,15 +1,60 @@
 {
-  "updated": "2026/12/16 18:39",
-  "date": "2026-12-16",
+  "updated": "2026/12/17 10:59",
+  "date": "2026-12-17",
   "count": {
-    "up": 1,
-    "down": 1,
+    "up": 3,
+    "down": 2,
     "div": 3,
-    "earn": 9
+    "earn": 11
   },
   "items": [
     {
-      "title": "★本日の【サプライズ決算】速報 (12月16日)17:05株探ニュース",
+      "title": "【決算速報】カウリス、今期配当を0.7円増額修正8:40株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/65d84fbbf318a58ff5674d9b949a5a502eda6c3f",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】メディアL<6659>---27年3月期2Qは赤字縮小、経常損益は▲2億1700万円12/16フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/30b96b674495b276dad381da092d2ddb18354a28",
+      "type": "earn",
+      "code": "6659",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞Ｍリンクス、２７年３月期第２四半期決算は純損益２．１億円の赤字12/16ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/f9fee183805bc70234547916dfa33009721eae3e",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】メディアＬ、上期経常が赤字縮小で着地・7-9月期も赤字縮小12/16株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/1f08019f377062fdc1dab8380c972783484bf5f8",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】メディアリンクス、中間経常-218百万。12/16アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/d30ea068f902df3f35f219851fc01f9e7e9bcdcf",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "★本日の【サプライズ決算】速報 (12月16日)12/16株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/ceab006ce63e3f3f181cb6fd913d6f25ccd78383",
       "type": "earn",
       "code": "",
@@ -18,7 +63,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】コンフインタ、今期経常を一転35％減益に下方修正17:00株探ニュース",
+      "title": "【決算速報】コンフインタ、今期経常を一転35％減益に下方修正12/16株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/434b00351ccb7985b79677ed20e8f50794e0b234",
       "type": "down",
       "code": "",
@@ -27,7 +72,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ノイル、非開示だった今期最終は赤字継続へ15:46株探ニュース",
+      "title": "【決算速報】ノイル、非開示だった今期最終は赤字継続へ12/16株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/c9198d2415429ab1d5ae399ef6897a99251f1159",
       "type": "earn",
       "code": "",
@@ -36,7 +81,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ニデック、今期最終を60％上方修正・5期ぶり最高益更新へ15:42株探ニュース",
+      "title": "【決算速報】ニデック、今期最終を60％上方修正・5期ぶり最高益更新へ12/16株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/5bfeb0721ad101b5d3d674672572c4fced7581ea",
       "type": "up",
       "code": "",
@@ -45,7 +90,7 @@
       "source": "yahoo"
     },
     {
-      "title": "＜決算速報＞ニデック、２７年３月期第２四半期決算は純利益３．２倍15:40ウエルスアドバイザー",
+      "title": "＜決算速報＞ニデック、２７年３月期第２四半期決算は純利益３．２倍12/16ウエルスアドバイザー",
       "link": "https://finance.yahoo.co.jp/news/detail/0449c089f88f4a41a70c0f2f2f30ba9e2f84a23e",
       "type": "earn",
       "code": "",
@@ -54,7 +99,7 @@
       "source": "yahoo"
     },
     {
-      "title": "＜決算速報＞ニデック、２７年３月期第１四半期決算は純利益２．４倍15:40ウエルスアドバイザー",
+      "title": "＜決算速報＞ニデック、２７年３月期第１四半期決算は純利益２．４倍12/16ウエルスアドバイザー",
       "link": "https://finance.yahoo.co.jp/news/detail/c27822464b9de66216ab39d3903d84d206a7a6f0",
       "type": "earn",
       "code": "",
@@ -63,7 +108,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ニデック、中間税引前150,761百万。事前予想を上回る15:40アイフィス株予報",
+      "title": "【決算速報】ニデック、中間税引前150,761百万。事前予想を上回る12/16アイフィス株予報",
       "link": "https://finance.yahoo.co.jp/news/detail/3ebe7ea9b14ed442ade0477de07a268b22c49e0c",
       "type": "earn",
       "code": "",
@@ -72,7 +117,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】いちごオフィ、今期経常は1％減益へ15:31株探ニュース",
+      "title": "【決算速報】いちごオフィ、今期経常は1％減益へ12/16株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/1e8c69e3006edc86ff762d3f0259fef380e0f4e6",
       "type": "earn",
       "code": "",
@@ -81,7 +126,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ＮＴＴ都市Ｒ、今期経常は5％減益へ15:31株探ニュース",
+      "title": "【決算速報】ＮＴＴ都市Ｒ、今期経常は5％減益へ12/16株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/dadbf2a130d37a1d8f56e97939a5b2a6cbb33cf3",
       "type": "earn",
       "code": "",
@@ -90,7 +135,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】イシン、今期配当を30円に修正15:30株探ニュース",
+      "title": "【決算速報】イシン、今期配当を30円に修正12/16株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/db3717df64f0b7216b6a150241386a8382682d32",
       "type": "div",
       "code": "",
@@ -99,7 +144,7 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】かがやきＨＤ、未定だった今期配当は無配継続12:28株探ニュース",
+      "title": "【決算速報】かがやきＨＤ、未定だった今期配当は無配継続12/16株探ニュース",
       "link": "https://finance.yahoo.co.jp/news/detail/65f8b812adac76487d1491d1bdfbe2c19fedcdbb",
       "type": "div",
       "code": "",
@@ -108,31 +153,31 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】フロンティアI<7050>---27年4月期2Qは減益、経常利益は8.2％減12/15フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/fef9c5b8f27787437dd49f460d2497611701cd13",
-      "type": "earn",
-      "code": "7050",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ブラス<2424>---27年7月期1Qは黒字転換、経常利益は3億6900万円12/15フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/7ccdfacecc7e528b307387885d5c5450899e689f",
-      "type": "earn",
-      "code": "2424",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】インテリＷ、今期配当を見送り12/15株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/0e413c237e3b7d7acedbcd16d1169403da4a0562",
-      "type": "div",
+      "title": "仏成長率見通し、26年0.2％に下方修正　回復短期的＝ＩＮＳＥＥ10:55ロイター",
+      "link": "https://finance.yahoo.co.jp/news/detail/b38d5853addd217632b977c8355d22a7efe85868",
+      "type": "down",
       "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
+    },
+    {
+      "title": "2024年1月に新NISAで買ったみずほFG株100株は約2.8倍に。配当6回で「4万4000円」、直近は1回で1万円10:55LIMO",
+      "link": "https://finance.yahoo.co.jp/news/detail/381da108a3f655880be4d67c29b55ee612087790",
+      "type": "div",
+      "code": "2024",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "みずほFG「毎期5円を目安に増配」の方針で、今期は55円増の予想。2024年1月から新NISAで100株、6回の配当はいくら？(LIMO)",
+      "link": "https://news.yahoo.co.jp/articles/7f88b2b5b2183882f173e1b65be1f26a4de88e96?source=rss",
+      "type": "up",
+      "code": "2024",
+      "pub": "Thu, 17 Dec 2026 01:50:00 GMT",
+      "desc": "みずほフィナンシャルグループ＜8411＞（以下、みずほFG）は12月4日、2027年3月期の中間配当の支払いを始めました。1株100円で、100株を持つ株主の受取額は税引前で1万円です。前年の中間配当",
+      "source": "yahoo_news"
     }
   ],
   "schedule": []
