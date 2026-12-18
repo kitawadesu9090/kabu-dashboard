@@ -1,16 +1,25 @@
 {
-  "updated": "2026/12/17 10:59",
-  "date": "2026-12-17",
+  "updated": "2026/12/18 10:06",
+  "date": "2026-12-18",
   "count": {
-    "up": 3,
+    "up": 6,
     "down": 2,
-    "div": 3,
-    "earn": 11
+    "div": 2,
+    "earn": 7
   },
   "items": [
     {
-      "title": "【決算速報】カウリス、今期配当を0.7円増額修正8:40株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/65d84fbbf318a58ff5674d9b949a5a502eda6c3f",
+      "title": "【決算速報】アスクル<2678>---27年5月期2Qは黒字転換、経常利益は8億7900万円12/17フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/f79e3911f35dc91023b962f2f7b82b1f76d7517d",
+      "type": "earn",
+      "code": "2678",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ベビカレ、今期最終を9.6倍上方修正12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/b96eba4294cd6b3d4b2dff342710dd6bf1546633",
       "type": "up",
       "code": "",
       "pub": "",
@@ -18,17 +27,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】メディアL<6659>---27年3月期2Qは赤字縮小、経常損益は▲2億1700万円12/16フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/30b96b674495b276dad381da092d2ddb18354a28",
-      "type": "earn",
-      "code": "6659",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞Ｍリンクス、２７年３月期第２四半期決算は純損益２．１億円の赤字12/16ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/f9fee183805bc70234547916dfa33009721eae3e",
+      "title": "★本日の【サプライズ決算】速報 (12月17日)12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/07fc335b1f24d5c4595ced6b99b4fa18fdb2daf0",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -36,35 +36,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】メディアＬ、上期経常が赤字縮小で着地・7-9月期も赤字縮小12/16株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/1f08019f377062fdc1dab8380c972783484bf5f8",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】メディアリンクス、中間経常-218百万。12/16アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/d30ea068f902df3f35f219851fc01f9e7e9bcdcf",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "★本日の【サプライズ決算】速報 (12月16日)12/16株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/ceab006ce63e3f3f181cb6fd913d6f25ccd78383",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】コンフインタ、今期経常を一転35％減益に下方修正12/16株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/434b00351ccb7985b79677ed20e8f50794e0b234",
+      "title": "【決算速報】ゴルドウイン、今期経常を14％下方修正12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/d06d939047eabfdfe9dde50722d4958f8ab19213",
       "type": "down",
       "code": "",
       "pub": "",
@@ -72,89 +45,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ノイル、非開示だった今期最終は赤字継続へ12/16株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/c9198d2415429ab1d5ae399ef6897a99251f1159",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ニデック、今期最終を60％上方修正・5期ぶり最高益更新へ12/16株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/5bfeb0721ad101b5d3d674672572c4fced7581ea",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞ニデック、２７年３月期第２四半期決算は純利益３．２倍12/16ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/0449c089f88f4a41a70c0f2f2f30ba9e2f84a23e",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞ニデック、２７年３月期第１四半期決算は純利益２．４倍12/16ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/c27822464b9de66216ab39d3903d84d206a7a6f0",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ニデック、中間税引前150,761百万。事前予想を上回る12/16アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/3ebe7ea9b14ed442ade0477de07a268b22c49e0c",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】いちごオフィ、今期経常は1％減益へ12/16株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/1e8c69e3006edc86ff762d3f0259fef380e0f4e6",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＮＴＴ都市Ｒ、今期経常は5％減益へ12/16株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/dadbf2a130d37a1d8f56e97939a5b2a6cbb33cf3",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】イシン、今期配当を30円に修正12/16株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/db3717df64f0b7216b6a150241386a8382682d32",
-      "type": "div",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】かがやきＨＤ、未定だった今期配当は無配継続12/16株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/65f8b812adac76487d1491d1bdfbe2c19fedcdbb",
-      "type": "div",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "仏成長率見通し、26年0.2％に下方修正　回復短期的＝ＩＮＳＥＥ10:55ロイター",
-      "link": "https://finance.yahoo.co.jp/news/detail/b38d5853addd217632b977c8355d22a7efe85868",
+      "title": "【決算速報】シンバイオ、今期最終を赤字拡大に下方修正12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/390d0bcf675c0fc8c8d986fb087bdf1f8830db2b",
       "type": "down",
       "code": "",
       "pub": "",
@@ -162,22 +54,112 @@
       "source": "yahoo"
     },
     {
-      "title": "2024年1月に新NISAで買ったみずほFG株100株は約2.8倍に。配当6回で「4万4000円」、直近は1回で1万円10:55LIMO",
-      "link": "https://finance.yahoo.co.jp/news/detail/381da108a3f655880be4d67c29b55ee612087790",
-      "type": "div",
-      "code": "2024",
+      "title": "【決算速報】イノバセル、今期経常を赤字縮小に上方修正12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/283306c3165762a1d46f1019dce635726dff4a2a",
+      "type": "up",
+      "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "みずほFG「毎期5円を目安に増配」の方針で、今期は55円増の予想。2024年1月から新NISAで100株、6回の配当はいくら？(LIMO)",
-      "link": "https://news.yahoo.co.jp/articles/7f88b2b5b2183882f173e1b65be1f26a4de88e96?source=rss",
+      "title": "【決算速報】ノバシステム、今期経常を2％上方修正・最高益予想を上乗せ、配当も28円増額12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/570d2911bb25181c65096f53430aa3cd7c50dc9a",
       "type": "up",
-      "code": "2024",
-      "pub": "Thu, 17 Dec 2026 01:50:00 GMT",
-      "desc": "みずほフィナンシャルグループ＜8411＞（以下、みずほFG）は12月4日、2027年3月期の中間配当の支払いを始めました。1株100円で、100株を持つ株主の受取額は税引前で1万円です。前年の中間配当",
-      "source": "yahoo_news"
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ＨＵＬＩＣＲ、今期経常を一転1％増益に上方修正、分配金も40円増額12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/c97bc40ad6c116e69c9014dbdd38c31d15fb8da7",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ＥＡＪ、今期経常を30％上方修正、未定だった配当は6円増配12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/eec3a142a43ff1b4554bffb4e2ac8c1618ee298a",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ダブスタ、今期経常を14％上方修正12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/98c42012bce544c457a0d7e790243d96818c1bf3",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】アスクル、上期経常が黒字浮上で着地・9-11月期も黒字浮上12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/f444a67668a244bc96942323024e4f17848b6c86",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】トーセイＲ、今期経常は8％増で2期ぶり最高益更新へ12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/e1e8ac59e8dedb4429894021c0734e61c4381e91",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ＫＤＸ不動産、今期経常は8％増で2期ぶり最高益更新へ12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/fb8759ff3eeed3ee79672a447a09df752b866b72",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞アスクル、２７年５月期第２四半期決算は純損益１．３億円の黒字12/17ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/c9b0ce1eb5e92ee2cc4eb0e673eb59b97ea358ee",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】アスクル、中間経常879百万。12/17アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/82bbdda6baced14746dffa9223e63c00c747653e",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】シンデンハイ、株式分割に伴い配当予想を修正12/17株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/fef4076a2c3fa637a15b45a65c235770ae3a21c5",
+      "type": "div",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】シンデンハイテク、27年03月年間1株配当212.50円。12/17アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/bac1b47ad9a292288b46f6ac22dab685ce1b2857",
+      "type": "div",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
     }
   ],
   "schedule": []
