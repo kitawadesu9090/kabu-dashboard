@@ -1,25 +1,25 @@
 {
-  "updated": "2026/12/21 09:51",
-  "date": "2026-12-21",
+  "updated": "2026/12/22 11:57",
+  "date": "2026-12-22",
   "count": {
-    "up": 9,
-    "down": 3,
-    "div": 1,
-    "earn": 3
+    "up": 3,
+    "down": 2,
+    "div": 2,
+    "earn": 6
   },
   "items": [
     {
-      "title": "【決算速報】CAICAD<2315>---26年10月期は赤字転落、経常損益は▲5000万円12/18フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/4fee1814fcdb0979c749ddfacabb7aa6a7bff9ae",
+      "title": "【決算速報】大光<3160>---27年5月期2Qは赤字転落、経常損益は▲7000万円12/21フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/22eb34ca0a9c487386474c422b325ae5943e6ef2",
       "type": "earn",
-      "code": "2315",
+      "code": "3160",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "★本日の【サプライズ決算】速報 (12月18日)12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/26b9a696d3ea8c88f568c4c54ef8ff716ea2891f",
+      "title": "★本日の【サプライズ決算】速報 (12月21日)12/21株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/8239ca7c9612becb38edb132d26c8aed3abfd3b8",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -27,8 +27,17 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ロボホーム、今期配当を3円増額修正12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/e40cadc79f29b0cf120330bd735264f1fe9617f8",
+      "title": "【決算速報】ＧＭＯインタ、今期最終を一転37％減益に下方修正、今期末配当を見送り12/21株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/44c07a7521b94398036da9a4ddf624d9c8c141f8",
+      "type": "down",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ＧＭＯコマス、今期経常を2％上方修正、配当も1.26円増額12/21株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/e90fd2c21830db809e93949b68b6a8a84c52540a",
       "type": "up",
       "code": "",
       "pub": "",
@@ -36,8 +45,35 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ロボットホーム、26年12月年間1株配当5円。12/18アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/d8a6a847904d2e89c29c1bf6ea69ee40163049a9",
+      "title": "【決算速報】大光、上期経常が赤字転落で着地・9-11月期も赤字転落12/21株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/0d5b44e1d8ebba7d5ff397c4f38c2f779f1317aa",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】象印、前期経常を一転4％増益に上方修正12/21株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/49452f2fb7bdcbaad3e4919fa02b6f703b4b1987",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】いい生活、今期配当を1円増額修正12/21株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/c1ee95b077381e395dcbc13923cda06c1edd16f9",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】アエリア、未定だった今期配当は5円実施12/21株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/7039374544d1bcf26864d39861e4c79e8f518dc3",
       "type": "div",
       "code": "",
       "pub": "",
@@ -45,8 +81,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】Ｒみらい、今期経常は37％増で14期ぶり最高益更新へ12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/fc9a82333dad182a197015eeb449d2d730bbf527",
+      "title": "＜決算速報＞大光、２７年５月期第２四半期決算は純損益１．８億円の赤字12/21ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/295cf1799b463965d6860eb752ac2112527c1c6c",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -54,35 +90,26 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】コロンビア、今期配当を30円増額修正12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/91bf2a65803d7afe842cf7e42fce9fc6e1f4f714",
-      "type": "up",
+      "title": "【決算速報】アエリア、26年12月年間1株配当5円。12/21アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/a0711c7682876ebf90afc8388e76eb0961f0a165",
+      "type": "div",
       "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】アップコン、未定だった今期配当は6円増配12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/71ce541127d09767b6ced40802f753a64aadb6fb",
-      "type": "up",
+      "title": "【決算速報】大光、中間経常-70百万。事前予想と同水準12/21アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/756ac5d7490a2be7e799974d8f21b5750204a8be",
+      "type": "earn",
       "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】長栄、今期経常を14％下方修正、配当は100円増額12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/f33f898e230d0c7dc4b5e51c118dff234636de42",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＣＡＩＣＡＤ、前期経常が一転赤字で下振れ着地・今期は赤字拡大へ12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/0a2511bf5df8efddf6aa547d01443ab9e8557749",
+      "title": "【決算速報】オーウイル、今期経常を21％下方修正12/21株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/36c5e2ff011d437abb7aa41479f7f485ef4075be",
       "type": "down",
       "code": "",
       "pub": "",
@@ -90,66 +117,12 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】大光、今期最終を一転赤字に下方修正12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/5ef5990d9c7f7862c4bb38b4c6a5d60432d87127",
-      "type": "down",
+      "title": "「ラブブ」ブームのあっけない終幕　「ポップマート」売上高ほぼ半減、転売市場では定価の7分の1で取引も(J-CASTニュース)",
+      "link": "https://news.yahoo.co.jp/articles/82461ca7794736cf9af83d2e9784a2d2dd610a5a?source=rss",
+      "type": "earn",
       "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】アドベンチャ、未定だった今期配当は35円増配12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/35fe1f98e1f04e5ac699b83a11686a3e133a44f0",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】スターマイカ、前期経常を12％上方修正・最高益予想を上乗せ12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/7c8225ff48529fc58565e0a54a6a5fc6c180bd33",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ジャパニアス、前期経常を一転10％減益に下方修正12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/9c79174865cc978b461079da549c3fd89c9ae82c",
-      "type": "down",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】シャノン、今期配当を10円増額修正12/18株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/49e49002909b023c8e6e9b935423f1aee8f87493",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "イタリア中銀、26年成長率予想1％に据え置き　物価見通し上方修正9:36ロイター",
-      "link": "https://finance.yahoo.co.jp/news/detail/5e53bb37bba3612efb67947073030eb5d1b0f9c2",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "国内線の航空機燃料税、引き上げ3年先送りへ　与党税制改正大綱(Aviation Wire)",
-      "link": "https://news.yahoo.co.jp/articles/6b8db92806d312c835c8ccca105b1b1c9a8c834c?source=rss",
-      "type": "up",
-      "code": "",
-      "pub": "Sun, 20 Dec 2026 23:55:32 GMT",
-      "desc": "国内線の航空機燃料税の引き上げが、3年間先送りされる見通しとなった。自民党と日本維新の会は12月18日にまとめた2027年度税制改正大綱で、2027年4月1日に予定していた軽減税率の引き上げを、203",
+      "pub": "Tue, 22 Dec 2026 02:30:00 GMT",
+      "desc": "人気キャラクター「ラブブ（LABUBU）」を展開する中国の玩具メーカー、ポップマート（POP MART）が2026年12月18日、ニューヨークの5番街にアメリカ初のグローバル旗艦店をオープンした。世界",
       "source": "yahoo_news"
     }
   ],
