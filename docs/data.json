@@ -1,79 +1,16 @@
 {
-  "updated": "2026/12/22 11:57",
-  "date": "2026-12-22",
+  "updated": "2026/12/23 10:53",
+  "date": "2026-12-23",
   "count": {
     "up": 3,
     "down": 2,
-    "div": 2,
-    "earn": 6
+    "div": 4,
+    "earn": 8
   },
   "items": [
     {
-      "title": "【決算速報】大光<3160>---27年5月期2Qは赤字転落、経常損益は▲7000万円12/21フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/22eb34ca0a9c487386474c422b325ae5943e6ef2",
-      "type": "earn",
-      "code": "3160",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "★本日の【サプライズ決算】速報 (12月21日)12/21株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/8239ca7c9612becb38edb132d26c8aed3abfd3b8",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＧＭＯインタ、今期最終を一転37％減益に下方修正、今期末配当を見送り12/21株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/44c07a7521b94398036da9a4ddf624d9c8c141f8",
-      "type": "down",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＧＭＯコマス、今期経常を2％上方修正、配当も1.26円増額12/21株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/e90fd2c21830db809e93949b68b6a8a84c52540a",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】大光、上期経常が赤字転落で着地・9-11月期も赤字転落12/21株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/0d5b44e1d8ebba7d5ff397c4f38c2f779f1317aa",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】象印、前期経常を一転4％増益に上方修正12/21株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/49452f2fb7bdcbaad3e4919fa02b6f703b4b1987",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】いい生活、今期配当を1円増額修正12/21株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/c1ee95b077381e395dcbc13923cda06c1edd16f9",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】アエリア、未定だった今期配当は5円実施12/21株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/7039374544d1bcf26864d39861e4c79e8f518dc3",
+      "title": "【決算速報】サンリツ、今期配当を見送り12/22株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/0b35b0336f9f97d5355eda7d13e63f5e215b4d06",
       "type": "div",
       "code": "",
       "pub": "",
@@ -81,17 +18,8 @@
       "source": "yahoo"
     },
     {
-      "title": "＜決算速報＞大光、２７年５月期第２四半期決算は純損益１．８億円の赤字12/21ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/295cf1799b463965d6860eb752ac2112527c1c6c",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】アエリア、26年12月年間1株配当5円。12/21アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/a0711c7682876ebf90afc8388e76eb0961f0a165",
+      "title": "【決算速報】サンリツ、27年03月年間1株配当0円。12/22アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/a8d7a5f3053b0680780caae697113a1f4c8985a6",
       "type": "div",
       "code": "",
       "pub": "",
@@ -99,17 +27,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】大光、中間経常-70百万。事前予想と同水準12/21アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/756ac5d7490a2be7e799974d8f21b5750204a8be",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】オーウイル、今期経常を21％下方修正12/21株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/36c5e2ff011d437abb7aa41479f7f485ef4075be",
+      "title": "【決算速報】ＬＡホールデ、今期経常を37％下方修正12/22株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/3ae77cc1f43a0bb035f332175263d4d2159e891d",
       "type": "down",
       "code": "",
       "pub": "",
@@ -117,12 +36,129 @@
       "source": "yahoo"
     },
     {
-      "title": "「ラブブ」ブームのあっけない終幕　「ポップマート」売上高ほぼ半減、転売市場では定価の7分の1で取引も(J-CASTニュース)",
-      "link": "https://news.yahoo.co.jp/articles/82461ca7794736cf9af83d2e9784a2d2dd610a5a?source=rss",
+      "title": "【決算速報】スローガン<9253>---27年2月期3Qは増益、経常利益は7.5％増12/22フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/9d29bf8a7645e76000322898adee6b20e1b49bae",
+      "type": "earn",
+      "code": "9253",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】日本オラクル<4716>---27年5月期2Qは増益、経常利益は19.9％増12/22フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/e6cfefb24053e46c3caf5b84f6ae41aef5b5df2b",
+      "type": "earn",
+      "code": "4716",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "★本日の【サプライズ決算】速報 (12月22日)12/22株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/aed54fc60f3c7b56277c87e394d491131d662c18",
       "type": "earn",
       "code": "",
-      "pub": "Tue, 22 Dec 2026 02:30:00 GMT",
-      "desc": "人気キャラクター「ラブブ（LABUBU）」を展開する中国の玩具メーカー、ポップマート（POP MART）が2026年12月18日、ニューヨークの5番街にアメリカ初のグローバル旗艦店をオープンした。世界",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】シップＨＤ、今期最終を190億～210億円に上方修正12/22株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/fa2e30cdac0e1ada09107650e9f0cfac11275d21",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】日本オラクル、上期経常が20％増益で着地・9-11月期も15％増益12/22株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/ac6c964ca3c7dd25193da9a74c0ff79bebee78b4",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】スローガン、3-11月期(3Q累計)経常は7％増益・通期計画を超過、今期配当を14円で4期ぶり復配へ12/22株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/d32e5edaea7ec4cce98106aed5d6642f12f09250",
+      "type": "div",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞日本オラクル、２７年５月期第２四半期決算は純利益１８．３％増の２ケタ増益12/22ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/6137a03fea84208bad4e8f5b20d80c1e29c1fb0a",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞スローガン、２７年２月期第３四半期決算は純利益１７．５％増の２ケタ増益12/22ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/9ced0e4f9cd24fef706aa2f5102ac59ee80c4914",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】スローガン、27年02月年間1株配当14円。12/22アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/9b22dc8d6cad1742641addb9d6d0852de6918a4c",
+      "type": "div",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】スローガン、3Q累計経常308百万。12/22アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/922af1b07000bd687f2efd148b5771e3f70d594d",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】日本オラクル、中間経常51,761百万。アナリスト予想とほぼ同水準12/22アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/9a570f2af336ad9c17026b83c428f860ddcd28ad",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ムゲンＥ、今期経常を26％下方修正、配当も26円減額12/22株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/5ff4f8e08798bc46470e9931d32cd65cab94f5f0",
+      "type": "down",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ＢＢタワー、今期経常を一転43％増益に上方修正・21期ぶり最高益、配当も2円増額12/22株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/ff84ae592ed39571eceeb5336eb97abaec303df1",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "日銀金融政策決定会合（2026年12月）～政策金利を1.5％程度へ引き上げ、3月に1.75％到達で一旦様子見へ【解説：東京海上アセットマネジメント】(THE GOLD ONLINE（ゴールドオンライン）)",
+      "link": "https://news.yahoo.co.jp/articles/c3b58e9d07b82de15795ab6d7c820a9d1c9dd2f8?source=rss",
+      "type": "up",
+      "code": "2026",
+      "pub": "Wed, 23 Dec 2026 01:00:37 GMT",
+      "desc": "日本銀行（日銀）は12月の金融政策決定会合で、政策金利を1.50％程度へ引き上げました。植田和男総裁の記者会見では、金融環境は依然として緩和的との認識が示される一方、円安が基調的な物価上昇率を押し上げ",
       "source": "yahoo_news"
     }
   ],
