@@ -1,34 +1,70 @@
 {
-  "updated": "2026/12/23 10:53",
-  "date": "2026-12-23",
+  "updated": "2026/12/24 11:06",
+  "date": "2026-12-24",
   "count": {
-    "up": 3,
-    "down": 2,
-    "div": 4,
-    "earn": 8
+    "up": 7,
+    "down": 1,
+    "div": 1,
+    "earn": 13
   },
   "items": [
     {
-      "title": "【決算速報】サンリツ、今期配当を見送り12/22株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/0b35b0336f9f97d5355eda7d13e63f5e215b4d06",
-      "type": "div",
+      "title": "【決算速報】エーアイ、今期経常を一転14％増益に上方修正10:00株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/f46f9104840983515770c3c04c0745c7388d81c7",
+      "type": "up",
       "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】サンリツ、27年03月年間1株配当0円。12/22アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/a8d7a5f3053b0680780caae697113a1f4c8985a6",
-      "type": "div",
+      "title": "【決算速報】ＮａＩＴＯ<7624>---27年2月期3Qは増益、経常利益は496.7％増12/23フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/86a1c58a9d3c575e2c34a39a5e3c9d52c5b3c538",
+      "type": "earn",
+      "code": "7624",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】セキチュー<9976>---27年2月期3Qは増益、経常利益は21.8％増12/23フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/d6901ede760c68261402cbe89e003c746889f397",
+      "type": "earn",
+      "code": "9976",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】YEデジタル<2354>---27年2月期3Qは減益、経常利益は45.3％減12/23フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/c830a82f3bc6f70bb3f8d749110d2c9c9642d33e",
+      "type": "earn",
+      "code": "2354",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "★本日の【サプライズ決算】速報 (12月23日)12/23株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/fbb4b3d8ecad99cf04311d5da59b56a6abd27442",
+      "type": "earn",
       "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ＬＡホールデ、今期経常を37％下方修正12/22株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/3ae77cc1f43a0bb035f332175263d4d2159e891d",
+      "title": "【決算速報】ＧＬＰ、今期経常を一転4％増益に上方修正・3期ぶり最高益、分配金も435円増額12/23株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/afa613c241330bf7b175a6444f542d93c9c1ac69",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ゼンムテック、今期経常を一転65％減益に下方修正12/23株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/6636530bb34a7a1ba62929f4a269f40bab0b1403",
       "type": "down",
       "code": "",
       "pub": "",
@@ -36,35 +72,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】スローガン<9253>---27年2月期3Qは増益、経常利益は7.5％増12/22フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/9d29bf8a7645e76000322898adee6b20e1b49bae",
-      "type": "earn",
-      "code": "9253",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】日本オラクル<4716>---27年5月期2Qは増益、経常利益は19.9％増12/22フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/e6cfefb24053e46c3caf5b84f6ae41aef5b5df2b",
-      "type": "earn",
-      "code": "4716",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "★本日の【サプライズ決算】速報 (12月22日)12/22株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/aed54fc60f3c7b56277c87e394d491131d662c18",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】シップＨＤ、今期最終を190億～210億円に上方修正12/22株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/fa2e30cdac0e1ada09107650e9f0cfac11275d21",
+      "title": "【決算速報】バーチャレク、今期配当を15円増額修正12/23株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/b33461a818468baf01532bb7600e7cdf3ced4867",
       "type": "up",
       "code": "",
       "pub": "",
@@ -72,8 +81,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】日本オラクル、上期経常が20％増益で着地・9-11月期も15％増益12/22株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/ac6c964ca3c7dd25193da9a74c0ff79bebee78b4",
+      "title": "【決算速報】セキチュー、3-11月期(3Q累計)経常は22％増益・通期計画を超過12/23株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/2fec3883aebfb9269bb32b4f6db19c0d9a3549bf",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -81,8 +90,62 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】スローガン、3-11月期(3Q累計)経常は7％増益・通期計画を超過、今期配当を14円で4期ぶり復配へ12/22株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/d32e5edaea7ec4cce98106aed5d6642f12f09250",
+      "title": "【決算速報】ＹＥデジタル、3-11月期(3Q累計)経常が45％減益で着地・9-11月期も82％減益12/23株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/2f30b603a73c8520d51ea6afc85c00f70e037870",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ＮａＩＴＯ、今期経常を31％上方修正12/23株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/a4b503c52b0436ddf4273ec0b24fcfa2f8a26838",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ハートシード、今期経常を赤字縮小に上方修正12/23株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/63b708fc7d7459f4832a8b03b502045dfc471d08",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞セキチュー、２７年２月期第３四半期決算は純利益４．７％減12/23ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/0966da0b0b3bda49868d5885abe8aa9a4ed36f79",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞ＹＥＤＩＧＩ、２７年２月期第３四半期決算は純利益４９．８％減の大幅減益12/23ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/6234088375a17dc8d94aa398c84fc1d417c98a21",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "＜決算速報＞ＮａＩＴＯ、２７年２月期第３四半期決算は純利益６．６倍12/23ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/96167677a0d3a0bc7fae7fe75c3657e57838e835",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】バーチャレクスＨ、27年03月年間1株配当30円。12/23アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/ea4c8f8eaf7421404a95ed0aa636b246c2e19cc1",
       "type": "div",
       "code": "",
       "pub": "",
@@ -90,8 +153,8 @@
       "source": "yahoo"
     },
     {
-      "title": "＜決算速報＞日本オラクル、２７年５月期第２四半期決算は純利益１８．３％増の２ケタ増益12/22ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/6137a03fea84208bad4e8f5b20d80c1e29c1fb0a",
+      "title": "【決算速報】ＹＥデジタル、3Q累計経常725百万。12/23アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/4d5b51bf302144e039fd2a954ff79a6af0228792",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -99,8 +162,8 @@
       "source": "yahoo"
     },
     {
-      "title": "＜決算速報＞スローガン、２７年２月期第３四半期決算は純利益１７．５％増の２ケタ増益12/22ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/9ced0e4f9cd24fef706aa2f5102ac59ee80c4914",
+      "title": "【決算速報】セキチュー、3Q累計経常642百万。12/23アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/bfd6de039ad7181bb2e3609a95b4949d2f634963",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -108,17 +171,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】スローガン、27年02月年間1株配当14円。12/22アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/9b22dc8d6cad1742641addb9d6d0852de6918a4c",
-      "type": "div",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】スローガン、3Q累計経常308百万。12/22アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/922af1b07000bd687f2efd148b5771e3f70d594d",
+      "title": "【決算速報】ＮａＩＴＯ、3Q累計経常1,438百万。12/23アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/7c924f5609614308fd2333d89b728a2016be9b2f",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -126,26 +180,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】日本オラクル、中間経常51,761百万。アナリスト予想とほぼ同水準12/22アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/9a570f2af336ad9c17026b83c428f860ddcd28ad",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ムゲンＥ、今期経常を26％下方修正、配当も26円減額12/22株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/5ff4f8e08798bc46470e9931d32cd65cab94f5f0",
-      "type": "down",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＢＢタワー、今期経常を一転43％増益に上方修正・21期ぶり最高益、配当も2円増額12/22株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/ff84ae592ed39571eceeb5336eb97abaec303df1",
+      "title": "＜米国株情報＞アルトリアとＪＴ、英インペリアルに最終買収提案―買収額３００億ポンドに引き上げ10:25ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/4ae261416c07082eb2cdc96e0db3da1aee9dc684",
       "type": "up",
       "code": "",
       "pub": "",
@@ -153,12 +189,21 @@
       "source": "yahoo"
     },
     {
-      "title": "日銀金融政策決定会合（2026年12月）～政策金利を1.5％程度へ引き上げ、3月に1.75％到達で一旦様子見へ【解説：東京海上アセットマネジメント】(THE GOLD ONLINE（ゴールドオンライン）)",
-      "link": "https://news.yahoo.co.jp/articles/c3b58e9d07b82de15795ab6d7c820a9d1c9dd2f8?source=rss",
+      "title": "ゆうちょ銀行も貯金金利引き上げ、100万円の利息でも「アマプラ年会費」に1,118円足りない(LIMO)",
+      "link": "https://news.yahoo.co.jp/articles/f6151ac4a7be385bf77ae369f38729f5a541a1b0?source=rss",
       "type": "up",
-      "code": "2026",
-      "pub": "Wed, 23 Dec 2026 01:00:37 GMT",
-      "desc": "日本銀行（日銀）は12月の金融政策決定会合で、政策金利を1.50％程度へ引き上げました。植田和男総裁の記者会見では、金融環境は依然として緩和的との認識が示される一方、円安が基調的な物価上昇率を押し上げ",
+      "code": "",
+      "pub": "Thu, 24 Dec 2026 01:30:00 GMT",
+      "desc": "「メガバンクに続いて、ゆうちょも金利が上がるらしい」そう聞いて通帳やアプリの残高を眺め、「で、結局いくら増えるの？」と思った人もいるのではないでしょうか。◆【グラフ・一覧表】100万円を預けた場合の利",
+      "source": "yahoo_news"
+    },
+    {
+      "title": "『GTA6』効果でナイキ復活へ　減収決算の裏にある手応えと課題(DIGIDAY［日本版］)",
+      "link": "https://news.yahoo.co.jp/articles/e9cf2b0ea9f3a4d878e1717c7ee5278fb89763e5?source=rss",
+      "type": "earn",
+      "code": "",
+      "pub": "Thu, 24 Dec 2026 01:11:01 GMT",
+      "desc": "ナイキ（Nike）は、2026年11月30日に終了した2027年度第2四半期について予想を下回る決算を発表した一方で、ロックスター・ゲームス（Rockstar Games）が手がける大きな話題のオープ",
       "source": "yahoo_news"
     }
   ],
