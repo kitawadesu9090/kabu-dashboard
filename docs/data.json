@@ -1,79 +1,88 @@
 {
-  "updated": "2026/12/24 11:06",
-  "date": "2026-12-24",
+  "updated": "2026/12/25 11:00",
+  "date": "2026-12-25",
   "count": {
-    "up": 7,
-    "down": 1,
+    "up": 6,
+    "down": 4,
     "div": 1,
-    "earn": 13
+    "earn": 10
   },
   "items": [
     {
-      "title": "【決算速報】エーアイ、今期経常を一転14％増益に上方修正10:00株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/f46f9104840983515770c3c04c0745c7388d81c7",
-      "type": "up",
+      "title": "【決算速報】岡谷鋼機<7485>---27年2月期3Qは増益、経常利益は18.3％増12/24フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/bff9fa25f3934da32695b581a082cf7dd2321d49",
+      "type": "earn",
+      "code": "7485",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】しまむら<8227>---27年2月期3Qは増益、経常利益は8.1％増12/24フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/465c245e1b68af090318736897dff34f2b960a0f",
+      "type": "earn",
+      "code": "8227",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】平和堂<8276>---27年2月期3Qは減益、経常利益は19.9％減12/24フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/92287f739961048cda9f6c0850ac34b54cbb7d86",
+      "type": "earn",
+      "code": "8276",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】FフォースG<7068>---27年5月期2Qは増益、経常利益は9.3％増12/24フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/a82478e2810c023abeff48a9eae0786c8c7b3dfa",
+      "type": "earn",
+      "code": "7068",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ニイタカ<4465>---27年5月期2Qは増益、経常利益は6.5％増12/24フィスコ",
+      "link": "https://finance.yahoo.co.jp/news/detail/9a1ad23985644f1dccb0a514e2afb773a29f5686",
+      "type": "earn",
+      "code": "4465",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "★本日の【サプライズ決算】速報 (12月24日)12/24株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/4a4cf0e02715a7acb93ea50db94dbe0c72a59aeb",
+      "type": "earn",
       "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ＮａＩＴＯ<7624>---27年2月期3Qは増益、経常利益は496.7％増12/23フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/86a1c58a9d3c575e2c34a39a5e3c9d52c5b3c538",
-      "type": "earn",
-      "code": "7624",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】セキチュー<9976>---27年2月期3Qは増益、経常利益は21.8％増12/23フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/d6901ede760c68261402cbe89e003c746889f397",
-      "type": "earn",
-      "code": "9976",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】YEデジタル<2354>---27年2月期3Qは減益、経常利益は45.3％減12/23フィスコ",
-      "link": "https://finance.yahoo.co.jp/news/detail/c830a82f3bc6f70bb3f8d749110d2c9c9642d33e",
-      "type": "earn",
-      "code": "2354",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "★本日の【サプライズ決算】速報 (12月23日)12/23株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/fbb4b3d8ecad99cf04311d5da59b56a6abd27442",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＧＬＰ、今期経常を一転4％増益に上方修正・3期ぶり最高益、分配金も435円増額12/23株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/afa613c241330bf7b175a6444f542d93c9c1ac69",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ゼンムテック、今期経常を一転65％減益に下方修正12/23株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/6636530bb34a7a1ba62929f4a269f40bab0b1403",
+      "title": "【決算速報】ナイル、今期最終を1億1300万円の赤字に下方修正12/24株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/8709bb72abd557ed7efa32c79a9dd578d872afb7",
       "type": "down",
+      "code": "1300",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】岡谷鋼機、3-11月期(3Q累計)経常が18％増益で着地・9-11月期も33％増益12/24株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/d554eafe18e0b5c5dffb37c22f28ebbd2c49206f",
+      "type": "earn",
       "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】バーチャレク、今期配当を15円増額修正12/23株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/b33461a818468baf01532bb7600e7cdf3ced4867",
+      "title": "【決算速報】大阪製鉄、今期配当を7円増額修正12/24株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/7f3f9922a086f1079a7630a9f69e99c42225b085",
       "type": "up",
       "code": "",
       "pub": "",
@@ -81,8 +90,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】セキチュー、3-11月期(3Q累計)経常は22％増益・通期計画を超過12/23株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/2fec3883aebfb9269bb32b4f6db19c0d9a3549bf",
+      "title": "＜決算速報＞岡谷鋼機、２７年２月期第３四半期決算は純利益２７．６％増の大幅増益12/24ウエルスアドバイザー",
+      "link": "https://finance.yahoo.co.jp/news/detail/535d1219ee6aead02d291118abfc070b906aab74",
       "type": "earn",
       "code": "",
       "pub": "",
@@ -90,62 +99,8 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ＹＥデジタル、3-11月期(3Q累計)経常が45％減益で着地・9-11月期も82％減益12/23株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/2f30b603a73c8520d51ea6afc85c00f70e037870",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＮａＩＴＯ、今期経常を31％上方修正12/23株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/a4b503c52b0436ddf4273ec0b24fcfa2f8a26838",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ハートシード、今期経常を赤字縮小に上方修正12/23株探ニュース",
-      "link": "https://finance.yahoo.co.jp/news/detail/63b708fc7d7459f4832a8b03b502045dfc471d08",
-      "type": "up",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞セキチュー、２７年２月期第３四半期決算は純利益４．７％減12/23ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/0966da0b0b3bda49868d5885abe8aa9a4ed36f79",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞ＹＥＤＩＧＩ、２７年２月期第３四半期決算は純利益４９．８％減の大幅減益12/23ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/6234088375a17dc8d94aa398c84fc1d417c98a21",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜決算速報＞ＮａＩＴＯ、２７年２月期第３四半期決算は純利益６．６倍12/23ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/96167677a0d3a0bc7fae7fe75c3657e57838e835",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】バーチャレクスＨ、27年03月年間1株配当30円。12/23アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/ea4c8f8eaf7421404a95ed0aa636b246c2e19cc1",
+      "title": "【決算速報】大阪製鐵、27年03月年間1株配当76円。12/24アイフィス株予報",
+      "link": "https://finance.yahoo.co.jp/news/detail/564ec95a247706503e4065034cdf1c226523c8d1",
       "type": "div",
       "code": "",
       "pub": "",
@@ -153,35 +108,17 @@
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】ＹＥデジタル、3Q累計経常725百万。12/23アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/4d5b51bf302144e039fd2a954ff79a6af0228792",
-      "type": "earn",
+      "title": "【決算速報】カンセキ、今期経常を一転28％減益に下方修正12/24株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/f678f0495b57f68c6b0341024f387c72fd7a83e0",
+      "type": "down",
       "code": "",
       "pub": "",
       "desc": "",
       "source": "yahoo"
     },
     {
-      "title": "【決算速報】セキチュー、3Q累計経常642百万。12/23アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/bfd6de039ad7181bb2e3609a95b4949d2f634963",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "【決算速報】ＮａＩＴＯ、3Q累計経常1,438百万。12/23アイフィス株予報",
-      "link": "https://finance.yahoo.co.jp/news/detail/7c924f5609614308fd2333d89b728a2016be9b2f",
-      "type": "earn",
-      "code": "",
-      "pub": "",
-      "desc": "",
-      "source": "yahoo"
-    },
-    {
-      "title": "＜米国株情報＞アルトリアとＪＴ、英インペリアルに最終買収提案―買収額３００億ポンドに引き上げ10:25ウエルスアドバイザー",
-      "link": "https://finance.yahoo.co.jp/news/detail/4ae261416c07082eb2cdc96e0db3da1aee9dc684",
+      "title": "【決算速報】ＧＬＯＥ、今期売上を16％上方修正・最高予想を上乗せ12/24株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/8844e94208cabf27ff684412b1bc9cb134be9cba",
       "type": "up",
       "code": "",
       "pub": "",
@@ -189,21 +126,75 @@
       "source": "yahoo"
     },
     {
-      "title": "ゆうちょ銀行も貯金金利引き上げ、100万円の利息でも「アマプラ年会費」に1,118円足りない(LIMO)",
-      "link": "https://news.yahoo.co.jp/articles/f6151ac4a7be385bf77ae369f38729f5a541a1b0?source=rss",
+      "title": "【決算速報】ＦフォースＧ、上期経常は9％増益で着地、今期配当を20円増額修正12/24株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/36e7d048b339fba99ca27e784349fcc4c8c26d76",
       "type": "up",
       "code": "",
-      "pub": "Thu, 24 Dec 2026 01:30:00 GMT",
-      "desc": "「メガバンクに続いて、ゆうちょも金利が上がるらしい」そう聞いて通帳やアプリの残高を眺め、「で、結局いくら増えるの？」と思った人もいるのではないでしょうか。◆【グラフ・一覧表】100万円を預けた場合の利",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】平和堂、今期経常を一転21％減益に下方修正12/24株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/4d25378d7c4f25fd6a963c08157c51bd50ce6b14",
+      "type": "down",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】ニイタカ、今期経常を一転6％増益に上方修正12/24株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/392453dd2f1fa2deaaabd5bb433ae339d2fd5521",
+      "type": "up",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "【決算速報】しまむら、3-11月期(3Q累計)経常が8％増益で着地・9-11月期も10％増益12/24株探ニュース",
+      "link": "https://finance.yahoo.co.jp/news/detail/e1be2dd94a16c1e52f2b44688855da223bac8831",
+      "type": "earn",
+      "code": "",
+      "pub": "",
+      "desc": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "ユニクロなど 一部の新卒初任給を40万円に引き上げへ　年収目安は約640万円に(テレビ朝日系（ANN）)",
+      "link": "https://news.yahoo.co.jp/articles/15da0ecba6db86804f4f80260f0b8cab6937361f?source=rss",
+      "type": "up",
+      "code": "",
+      "pub": "Fri, 25 Dec 2026 01:58:43 GMT",
+      "desc": "アパレル大手のファーストリテイリングは、来年3月にユニクロなどのグループ企業に入社する一部の新卒社員の初任給を、40万円に引き上げると発表しました。対象は、国内外に転勤する「グローバルリーダー」候補と",
       "source": "yahoo_news"
     },
     {
-      "title": "『GTA6』効果でナイキ復活へ　減収決算の裏にある手応えと課題(DIGIDAY［日本版］)",
-      "link": "https://news.yahoo.co.jp/articles/e9cf2b0ea9f3a4d878e1717c7ee5278fb89763e5?source=rss",
+      "title": "経産省、CEV補助金を再開　対象は12月25日以降の登録から　補助額は6～8割に引き下げ　受け付けは4月以降(日刊自動車新聞)",
+      "link": "https://news.yahoo.co.jp/articles/533febd87b1fb782f6b4d812c80111ba156f542a?source=rss",
+      "type": "down",
+      "code": "",
+      "pub": "Fri, 25 Dec 2026 01:41:18 GMT",
+      "desc": "経済産業省は12月25日、電気自動車（EV）などの購入を補助するクリーンエネルギー自動車導入促進補助金（CEV補助金）を再開すると発表した。25日以降に新車登録する車両を対象とする。補助額は1月以降の",
+      "source": "yahoo_news"
+    },
+    {
+      "title": "ファストリが初任給40万円に引き上げ(共同通信)",
+      "link": "https://news.yahoo.co.jp/articles/328fb610cad0d1d54de5d4e9bb875e3a09ea5527?source=rss",
+      "type": "up",
+      "code": "",
+      "pub": "Fri, 25 Dec 2026 01:39:44 GMT",
+      "desc": "衣料品店「ユニクロ」を展開するファーストリテイリングは25日、2027年3月以降に入社する新入社員の初任給を現在の37万円から40万円に引き上げると発表した。国内グループ会社所属のグローバルリーダー候",
+      "source": "yahoo_news"
+    },
+    {
+      "title": "「ムダづかいをしてない限り、削れる費用なんてほぼないですよ」利益を出すために経費を削ろうとする社長に、3,000社以上の決算書を見てきた専門家が〈足し算をして〉とアドバイスしたワケ(THE GOLD ONLINE（ゴールドオンライン）)",
+      "link": "https://news.yahoo.co.jp/articles/02e63ac254bc3770feb49972b93229b8b5ab5c3a?source=rss",
       "type": "earn",
       "code": "",
-      "pub": "Thu, 24 Dec 2026 01:11:01 GMT",
-      "desc": "ナイキ（Nike）は、2026年11月30日に終了した2027年度第2四半期について予想を下回る決算を発表した一方で、ロックスター・ゲームス（Rockstar Games）が手がける大きな話題のオープ",
+      "pub": "Fri, 25 Dec 2026 01:00:38 GMT",
+      "desc": "人を採用したいが、人件費が増えたあとに利益を稼げるかどうかわからないから、踏み切れない。設備投資をしたいが、借入の返済に耐えられるかどうかわからないから怖い。――そうなってしまうのは、「利益をいくら稼",
       "source": "yahoo_news"
     }
   ],
